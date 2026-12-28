@@ -23,7 +23,7 @@ This is a starter template for musicians to host and share their ABC sheet music
 ## Usage
 
 1.  **Clone or Use Template:** Use this repository as a template or clone it to your local machine.
-2.  **Add Music:** Edit `abcs/repertoire.abc` or add your own `.abc` files to the `abcs/` directory.
+2.  **Add Music:** Edit `abcs/repertoire.abc`. Only this file is compiled by default. To build a different file, change `file_name` in `.github/workflows/deploy-site.yml`, and update the `cp` step and `public/index.html` to match.
 3.  **Commit and Push:** Commit your changes and push them to the `main` branch.
 4.  **View Site:** Go to your repository's "Settings" > "Pages" to see your deployed site URL (it might take a minute or two after the Action completes).
 
@@ -37,6 +37,12 @@ This is a starter template for musicians to host and share their ABC sheet music
 ## Customization
 
 You can modify `.github/workflows/deploy-site.yml` to change the input file name or output directories if needed.
+
+## Documentation
+
+*   [Architecture decisions](docs/adr/README.md) for this template.
+*   [System overview](https://github.com/matt20013/abc_docker/blob/master/docs/system-overview.md) of how the ABC Tune Book repositories fit together.
+*   [Glossary](https://github.com/matt20013/abc_docker/blob/master/docs/glossary.md) of ABC notation and project terms.
 
 ## Credits
 
